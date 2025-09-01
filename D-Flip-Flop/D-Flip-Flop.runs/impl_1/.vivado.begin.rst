@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="osama" Host="ubuntu" Pid="378618" HostCore="20" HostMemory="65455208">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="osama" Host="ubuntu" Pid="379885" HostCore="20" HostMemory="65455208">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="osama" Host="ubuntu" Pid="380816" HostCore="20" HostMemory="65455208">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="osama" Host="ubuntu" Pid="381426" HostCore="20" HostMemory="65455208">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="osama" Host="ubuntu" Pid="381606" HostCore="20" HostMemory="65455208">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="osama" Host="ubuntu" Pid="382877" HostCore="20" HostMemory="65455208">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="osama" Host="ubuntu" Pid="384043" HostCore="20" HostMemory="65455208">
+    </Process>
+</ProcessHandle>

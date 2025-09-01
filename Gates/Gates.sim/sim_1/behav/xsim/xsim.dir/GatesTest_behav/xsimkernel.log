@@ -1,0 +1,4 @@
+Running: xsim.dir/GatesTest_behav/xsimk -simmode gui -wdb GatesTest_behav.wdb -simrunnum 0 -socket 40563
+Design successfully loaded
+Design Loading Memory Usage: 181360 KB (Peak: 181416 KB)
+Design Loading CPU Usage: 830 ms
